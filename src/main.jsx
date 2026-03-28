@@ -4,6 +4,9 @@ import './index.css';
 import App from './App.jsx';
 import ErrorBoundary from './components/ErrorBoundary.jsx';
 
+import { supabase } from './services/supabaseClient';
+console.log('Supabase client:', supabase);
+
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <ErrorBoundary>
